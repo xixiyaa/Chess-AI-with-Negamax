@@ -1,0 +1,10 @@
+^C:\USERS\13507\DESKTOP\CHESS AI WITH NEGAMAX\BUILD\CMAKEFILES\759F374ABCD7F5862B03B4FB6F22F758\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/13507/Desktop/Chess AI with Negamax" "-BC:/Users/13507/Desktop/Chess AI with Negamax/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/13507/Desktop/Chess AI with Negamax/build/tictactoe.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

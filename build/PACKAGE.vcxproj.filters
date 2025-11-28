@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\13507\Desktop\Chess AI with Negamax\build\CMakeFiles\759f374abcd7f5862b03b4fb6f22f758\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{45842C26-9517-3F41-9C14-FCEC80BDDCD6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
